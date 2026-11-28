@@ -19,3 +19,7 @@ models/parser.model
 models/pisrl.model
 models/pos.model
 /models/
+
+# Local Adobe PDF Services credentials
+/pdfservices-api-credentials.json
+/private.key
